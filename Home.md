@@ -1,37 +1,28 @@
 # Weyin
-Weyin is an AI-moderated social media platform that aims to create a revolutionary online community. With the power of AI, Weyin provides a safe and inclusive space for users to connect, share ideas, and engage in meaningful conversations and intellectual discourse. Weyin aims to revolutionize social media, fostering a vibrant and respectful online environment while embracing the limitless possibilities that arise from the advancements in ML and AI
+Weyin is an AI-moderated social media platform that aims to create a revolutionary online community. With the power of AI, Weyin provides a safe and inclusive space for users to connect, share ideas, and engage in meaningful conversations and intellectual discourse. Weyin aims to revolutionize social media, fostering a vibrant and respectful online environment while embracing the limitless possibilities that arise from advancements in ML and AI.
+
 
 ### Purpose
+Weyin is a passion project intended to create a secure and respectful environment for users to engage and connect while reducing online harassment, promoting healthy discussions, and facilitating meaningful connections. It is also a means to learn, practice and showcase skills in software development, Amazon Web Services(AWS) cloud and DevOps engineering. 
 
+### S.M.A.R.T. Goals:
+**Specific:** 
 
-3. S.M.A.R.T. Goals:
-   - Establish specific, measurable, attainable, relevant, and time-bound goals.
-   - Break them down into smaller, actionable steps.
+Develop an AI-powered moderation system that effectively filters and addresses harmful content in real-time. 
 
-4. Research:
-   - Conduct thorough research and gather information about your chosen field.
-   - Read books, attend workshops, and connect with experts or enthusiasts.
+**Measurable:**
 
-5. Blueprint:
-   - Create a project plan with a clear timeline and milestones.
-   - Organize tasks, allocate resources, and set deadlines.
+Achieve a 90% accuracy rate in identifying and removing offensive or inappropriate posts.
 
-6. Steps:
-   - Start small and take the initial steps towards your project.
-   - Build momentum and confidence by accomplishing manageable tasks.
+**Attainable:**
 
-7. Supporters:
-   - Seek support and collaborate with like-minded individuals.
-   - Join communities, forums, and social media groups for guidance and inspiration.
+Collaborate with AI experts and leverage advanced algorithms to implement the moderation system.
 
-8. Action:
-   - Dive into your project with passion and enthusiasm.
-   - Write, create, volunteer—put your ideas into action.
+**Relevant:** 
 
-9. Review:
-   - Embrace learning from both successes and failures.
-   - Iterate and adapt your approach based on new insights and feedback.
+Align the platform's values with user needs for a safe and inclusive social media experience.
 
-10. Consistency:
-    - Stay committed and motivated by establishing a routine.
-    - Celebrate milestones and acknowledge progress along the way.
+**Time-bound:** 
+
+Complete the AI moderation system development within six months.
+
