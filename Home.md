@@ -32,6 +32,9 @@ Weyin is a passion project intended to create a secure and respectful environmen
    - Develop the AI-moderated social media platform's infrastructure, integrating the moderation system seamlessly.
    - Implement user-friendly interfaces, interactive features, and engaging user experiences.
 
+### Steps
+Go [here](https://github.com/users/DeXtreme/projects/3) to find the project plan and timelines.
+
 ### Review
    - Continuously monitor and evaluate the AI moderation system's performance and effectiveness.
    - Collect user feedback and iterate on the system to improve accuracy and adapt to emerging challenges.
