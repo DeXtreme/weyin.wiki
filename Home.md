@@ -6,23 +6,37 @@ Weyin is an AI-moderated social media platform that aims to create a revolutiona
 Weyin is a passion project intended to create a secure and respectful environment for users to engage and connect while reducing online harassment, promoting healthy discussions, and facilitating meaningful connections. It is also a means to learn, practice and showcase skills in software development, Amazon Web Services(AWS) cloud and DevOps engineering. 
 
 ### S.M.A.R.T. Goals:
-**Specific:** 
+- **Specific:** Develop an AI-powered moderation system that effectively filters and addresses harmful content in real-time. It will ensure comments are meaningful to the current conversation and do detract or digress from the subject matter
+- **Measurable:**  Achieve a 90% accuracy rate in identifying and blocking offensive or inappropriate posts.
+- **Attainable:**  Collaborate with AI experts and leverage advanced AI systems to implement the moderation system.
+- **Relevant:**  Align the platform's values with user needs for a safe, meaningful and inclusive social media experience.
+- **Time-bound:**  Complete the AI moderation system development within six months or less
 
-Develop an AI-powered moderation system that effectively filters and addresses harmful content in real-time. 
 
-**Measurable:**
+### Research
+- Conduct comprehensive research on AI algorithms, natural language processing, and content moderation techniques.
+- Research relevant packages an modules such as the recently released LangChain
+- Research already built tools such as ChatGPT and prompt engineering
 
-Achieve a 90% accuracy rate in identifying and removing offensive or inappropriate posts.
+### Blueprint
+   - Create a project plan with clear milestones and timelines.
+   - Define tasks: Develop AI models, design the moderation system architecture, and implement real-time content filtering.
+   - Set deadlines and establish a project management framework.
 
-**Attainable:**
 
-Collaborate with AI experts and leverage advanced algorithms to implement the moderation system.
+### Supporters
+   - Seek collaboration with fellow AI enthusiasts and web developers 
+   - Engage with online communities, forums, and organizations focused on responsible AI and online safety.
 
-**Relevant:** 
+### Action
+   - Develop the AI-moderated social media platform's infrastructure, integrating the moderation system seamlessly.
+   - Implement user-friendly interfaces, interactive features, and engaging user experiences.
 
-Align the platform's values with user needs for a safe and inclusive social media experience.
+### Review
+   - Continuously monitor and evaluate the AI moderation system's performance and effectiveness.
+   - Collect user feedback and iterate on the system to improve accuracy and adapt to emerging challenges.
 
-**Time-bound:** 
-
-Complete the AI moderation system development within six months.
-
+### Consistency
+   - Monitor the platform's performance and handle user inquiries.
+   - Regularly update and enhance the AI moderation system to stay ahead of evolving online threats.
+   - Celebrate milestones, acknowledge the positive impact, and foster a community-driven approach.
