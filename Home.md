@@ -33,7 +33,7 @@ Weyin is a passion project intended to create a secure and respectful environmen
    - Implement user-friendly interfaces, interactive features, and engaging user experiences.
 
 ### Steps
-Go [here](https://github.com/users/DeXtreme/projects/3) to find the project plan and timelines.
+Go [here](https://github.com/users/DeXtreme/projects/3) to find the project plan and timelines. The plan will be regularly updated to reflect new features, challenges and insights
 
 ### Review
    - Continuously monitor and evaluate the AI moderation system's performance and effectiveness.
